@@ -1,3 +1,3 @@
-# NFS native packs
+# Pacotes nativos NFS
 
-Game data packs downloaded by the NFS (native) app. No game data is in the APK.
+Pacotes de dados de jogos baixados pelo app NFS (nativo). Nenhum dado do jogo está no APK.
